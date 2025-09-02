@@ -1,5 +1,7 @@
 # ![RealWorld Example App using Kotlin and Spring](example-logo.png)
 
+<!-- Verified by Devin AI - repo access and lint functionality confirmed -->
+
 [![Actions](https://github.com/gothinkster/spring-boot-realworld-example-app/workflows/Java%20CI/badge.svg)](https://github.com/gothinkster/spring-boot-realworld-example-app/actions)
 
 > ### Spring boot + MyBatis codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the [RealWorld](https://github.com/gothinkster/realworld-example-apps) spec and API.
